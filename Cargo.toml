@@ -6,5 +6,5 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS gnutls component - security"
 
 [lib]
-name = "gnutls"
+name = "sigmaos_gnutls"
 path = "src/lib.rs"

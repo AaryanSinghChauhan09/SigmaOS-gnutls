@@ -1,10 +1,9 @@
-// Integration test for SigmaOS-gnutls
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
-
-use gnutls as _;
+use sigmaos_gnutls::*;
 
 #[test]
 fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+    assert!(matches!(pick_backend(), Some(_)));
+    let args: Vec<std::ffi::OsString> = ["example.com"].iter().map(Into::into).collect();
+    let out = client_argv(&args);
+    assert!(out.iter().any(|a| a == "-connect"));
 }
