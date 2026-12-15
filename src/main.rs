@@ -5,9 +5,16 @@ use std::env;
 use std::ffi::OsString;
 use std::process::ExitCode;
 
+const USAGE: &str = "usage: gnutls-cli [--insecure] [--port N] HOST [PORT]\n       gnutls-serv [--port N] [--x509certfile F] [--x509keyfile F]\n       gnutls-cli --print-cert HOST";
+
 fn usage() -> ! {
-    eprintln!("usage: gnutls-cli [--insecure] [--port N] HOST [PORT]\n       gnutls-serv [--port N] [--x509certfile F] [--x509keyfile F]\n       gnutls-cli --print-cert HOST");
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -26,7 +33,7 @@ fn main() -> ExitCode {
     };
     let args: Vec<OsString> = env::args_os().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     // --print-cert: show peer cert then exit
     if role == Role::Client && args.iter().any(|a| a == "--print-cert" || a == "-a") {
