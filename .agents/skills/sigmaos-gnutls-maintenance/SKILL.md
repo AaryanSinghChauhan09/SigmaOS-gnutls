@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gnutls-maintenance
-description: Maintain SigmaOS-gnutls (system): GnuTLS
+description: "Maintain SigmaOS-gnutls (system): GnuTLS"
 ---
 
 # SigmaOS-gnutls Maintenance & Parity Skill
