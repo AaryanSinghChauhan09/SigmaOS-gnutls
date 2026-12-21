@@ -7,7 +7,7 @@ description = "TLS toolkit: gnutls-cli/serv-compatible client+server over openss
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-gnutls"]
 depends_on = []
 
 [maturity]
