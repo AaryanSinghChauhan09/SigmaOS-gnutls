@@ -4,7 +4,7 @@ GnuTLS
 
 ## Overview
 
-`SigmaOS-gnutls` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-gnutls` — TLS toolkit: gnutls-cli/serv-compatible client+server over openssl/gnutls-cli backend, cert inspection. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
