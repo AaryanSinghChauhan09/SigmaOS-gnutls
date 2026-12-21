@@ -1,6 +1,6 @@
 # SigmaOS-gnutls
 
-- **Description:** GnuTLS
+- **Description:** TLS toolkit: gnutls-cli/serv-compatible client+server over openssl/gnutls-cli backend, cert inspection
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~303 non-empty LOC
 - **Tests:** `tests/` present
