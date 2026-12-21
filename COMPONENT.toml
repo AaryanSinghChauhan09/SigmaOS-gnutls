@@ -3,7 +3,7 @@ name = "SigmaOS-gnutls"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GnuTLS"
+description = "TLS toolkit: gnutls-cli/serv-compatible client+server over openssl/gnutls-cli backend, cert inspection"
 upstream = []
 
 [contract]
