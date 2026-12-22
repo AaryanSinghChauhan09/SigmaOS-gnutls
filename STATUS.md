@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GnuTLS
+- **Description:** TLS toolkit: gnutls-cli/serv-compatible client+server over openssl/gnutls-cli backend, cert inspection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-gnutls` · Version `0.1.0` · Kind `security` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
