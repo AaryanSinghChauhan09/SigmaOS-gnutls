@@ -4,7 +4,7 @@ GnuTLS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-gnutls`
 - **Maturity:** Implemented
 - **Language:** rust
 
